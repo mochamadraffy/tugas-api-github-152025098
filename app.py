@@ -3,8 +3,8 @@ from flask import Flask, jsonify, request
 app = Flask(__name__)
 
 mahasiswa = [
-    {"id": 1, "nama": "Raffy", "nim": "152024001", "jurusan": "Informatika"},
-    {"id": 2, "nama": "Haikal", "nim": "152024002", "jurusan": "Informatika"},
+    {"id": 1, "nama": "Raffy", "nim": "152025098", "jurusan": "Informatika"},
+    {"id": 2, "nama": "Haikal", "nim": "152025001", "jurusan": "Informatika"},
 ]
 
 
